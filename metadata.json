@@ -1,0 +1,5 @@
+{
+  "name": "虚拟销售数据模拟器",
+  "description": "一个交互式 Web 应用程序，通过分析真实的自动售货机销售数据，利用概率建模生成高度真实的虚拟订单数据集。",
+  "requestFramePermissions": []
+}
